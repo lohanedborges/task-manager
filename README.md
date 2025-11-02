@@ -32,3 +32,10 @@ O projeto cobre todo o ciclo QA — **frontend, backend, banco de dados, testes 
 ```bash
 cd backend
 node app.js
+
+💜 Autoria
+
+Desenvolvido por Lohane Borges
+
+Projeto criado para demonstração de conhecimentos técnicos em QA Manual e Automatizado.
+Interface e automações 100% funcionais.
