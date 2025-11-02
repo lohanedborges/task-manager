@@ -1,0 +1,10 @@
+title,done
+Estudar Cypress,false
+Criar relatório de testes,true
+Revisar automações,false
+Testar API Task Manager,false
+Apagar tarefas antigas,true
+Refatorar código,false
+Validar respostas da API,true
+Executar testes no Newman,false
+Gerar relatório HTML,true

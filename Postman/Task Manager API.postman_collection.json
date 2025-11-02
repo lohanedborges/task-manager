@@ -1,0 +1,103 @@
+{
+	"info": {
+		"_postman_id": "b85dfb23-4d3c-4e88-8a6d-d23b257a700c",
+		"name": "Task Manager API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "lohane-task-manager"
+	},
+	"item": [
+		{
+			"name": "GET - Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": [""]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET - Listar Tarefas",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/tasks",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["tasks"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST - Criar Nova Tarefa",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Aprender testes E2E com Cypress\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:3000/tasks",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["tasks"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PUT - Atualizar Tarefa",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"done\": true\n}"
+				},
+				"url": {
+					"raw": "http://localhost:3000/tasks/1",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["tasks", "1"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE - Excluir Tarefa",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/tasks/1",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["tasks", "1"]
+				}
+			},
+			"response": []
+		}
+	]
+}

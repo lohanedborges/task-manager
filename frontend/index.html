@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>📋 Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>📋 Task Manager</h1>
+      <p>Gerencie suas tarefas de forma simples e eficiente</p>
+    </header>
+
+    <main>
+      <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Digite uma nova tarefa..." />
+        <button id="addTaskBtn">Adicionar</button>
+      </div>
+      <div class="task-info">
+  <span id="taskCount">Nenhuma tarefa adicionada ainda.</span>
+  <button id="clearAllBtn" class="clear-all">Excluir Todas</button>
+</div>
+
+
+      <ul id="taskList" class="task-list"></ul>
+    </main>
+<section class="log-area">
+  <h3>Histórico de Ações</h3>
+  <ul id="logList" class="log-list"></ul>
+</section>
+
+    <footer>
+      <p>Desenvolvido por <strong>Lohane Borges</strong> 💜 | Testes automatizados com Cypress</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+	"info": {
+		"_postman_id": "12e8f3c0-5e3d-47b7-9489-1e24d6e8b874",
+		"name": "Task Manager API (com variáveis)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "lohane-task-manager"
+	},
+	"item": [
+		{
+			"name": "GET - Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/",
+					"host": ["{{baseUrl}}"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET - Listar Tarefas",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/tasks",
+					"host": ["{{baseUrl}}"],
+					"path": ["tasks"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST - Criar Nova Tarefa",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Aprender testes E2E com Cypress\"\n}"
+				},
+				"url": {
+					"raw": "{{baseUrl}}/tasks",
+					"host": ["{{baseUrl}}"],
+					"path": ["tasks"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PUT - Atualizar Tarefa",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"done\": true\n}"
+				},
+				"url": {
+					"raw": "{{baseUrl}}/tasks/{{taskId}}",
+					"host": ["{{baseUrl}}"],
+					"path": ["tasks", "{{taskId}}"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE - Excluir Tarefa",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/tasks/{{taskId}}",
+					"host": ["{{baseUrl}}"],
+					"path": ["tasks", "{{taskId}}"]
+				}
+			},
+			"response": []
+		}
+	]
+}
